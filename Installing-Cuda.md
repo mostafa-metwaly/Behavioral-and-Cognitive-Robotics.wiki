@@ -43,6 +43,7 @@ $  nvidia-smi
 |                               |                      |                  N/A |
 +-------------------------------+----------------------+----------------------+
 ```
+Its always recommended installing the Cuda toolkit for yous specific model using this [installation](https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=Ubuntu&target_version=18.04&target_type=deb_local)
 
 ### Installing nvidia cuda toolkit:  [source](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html)
 ```bash 
