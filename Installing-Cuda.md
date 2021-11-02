@@ -25,20 +25,36 @@ Requires system restart to work
 ### checking the installation:
 ```bash
  /usr/bin/nvidia-persistenced --verbose
- deviceQuery
- nvidia-smi
  nvcc -V
+ deviceQuery
 ```
+```bash
+$  nvidia-smi
+
++-----------------------------------------------------------------------------+
+| NVIDIA-SMI 495.29.05    Driver Version: 495.29.05    CUDA Version: 11.5     |
+|-------------------------------+----------------------+----------------------+
+| GPU  Name        Persistence-M| Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp  Perf  Pwr:Usage/Cap|         Memory-Usage | GPU-Util  Compute M. |
+|                               |                      |               MIG M. |
+|===============================+======================+======================|
+|   0  NVIDIA GeForce ...  On   | 00000000:01:00.0 Off |                  N/A |
+| N/A   55C    P5     8W /  N/A |    377MiB /  6078MiB |      2%      Default |
+|                               |                      |                  N/A |
++-------------------------------+----------------------+----------------------+
+```
+
 ### Installing nvidia cuda toolkit:  [source](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html)
 ```bash 
  sudo apt install nvidia-cuda-toolkit
  cat /proc/driver/nvidia/version
  nvcc -V
 ```
+
 Enable persistance mode:
 ```bash
 nvidia-smi -i <target gpu> -pm ENABLED
 ```
 
-NOw my CUDA Version: 11.5
+NOw my CUDA Version: 11.5, 
 Driver Version: 495.29.05
