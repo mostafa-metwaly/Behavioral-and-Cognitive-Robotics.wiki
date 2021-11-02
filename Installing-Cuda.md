@@ -1,6 +1,6 @@
-#For installing Cuda for the Ubuntu 18.04 on my laptop running with nvidia GTX 1060 Gmax
+# For installing Cuda for the Ubuntu 18.04 on my laptop running with nvidia GTX 1060 Gmax
 
-##Installing Cuda Drivers via package manager installation(installation source)[https://docs.nvidia.com/datacenter/tesla/tesla-installation-notes/index.html]
+## Installing Cuda Drivers via package manager installation(installation source)[https://docs.nvidia.com/datacenter/tesla/tesla-installation-notes/index.html]
 ```bash
  distribution=$(. /etc/os-release;echo $ID$VERSION_ID | sed -e 's/\.//g')
  wget https://developer.download.nvidia.com/compute/cuda/repos/$distribution/x86_64/cuda-$distribution.pin
@@ -12,7 +12,7 @@
  sudo apt-get -y install cuda-drivers
 ```
 
-##Installation of Post installation actions(source)[https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html#post-installation-actions]
+## Installation of Post installation actions(source)[https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html#post-installation-actions]
 ```bash
  export PATH=/usr/local/cuda-11.5/bin${PATH:+:${PATH}}
  systemctl status nvidia-persistenced
@@ -22,14 +22,14 @@
 ```
 Requires system restart to work
 
-###checking the installation:
+### checking the installation:
 ```bash
  /usr/bin/nvidia-persistenced --verbose
  deviceQuery
  nvidia-smi
  nvcc -V
 ```
-###Installing nvidia cuda toolkit:(source)[https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html]
+### Installing nvidia cuda toolkit:(source)[https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html]
 ```bash 
  sudo apt install nvidia-cuda-toolkit
  cat /proc/driver/nvidia/version
