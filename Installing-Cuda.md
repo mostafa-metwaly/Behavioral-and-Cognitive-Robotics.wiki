@@ -1,6 +1,6 @@
 For installing Cuda for the Ubuntu 18.04 on my laptop running with nvidia GTX 1060 Gmax
 
-'''bash
+```bash
  distribution=$(. /etc/os-release;echo $ID$VERSION_ID | sed -e 's/\.//g')
     6  wget https://developer.download.nvidia.com/compute/cuda/repos/$distribution/x86_64/cuda-$distribution.pin
     7  sudo mv cuda-$distribution.pin /etc/apt/preferences.d/cuda-repository-pin-600
@@ -21,4 +21,4 @@ For installing Cuda for the Ubuntu 18.04 on my laptop running with nvidia GTX 10
    22  sudo apt install nvidia-cuda-toolkit
    23  cat /proc/driver/nvidia/version
    24  nvcc -V
-'''
+```
