@@ -12,7 +12,7 @@
  sudo apt-get -y install cuda-drivers
 ```
 
-## Installation of Post installation actions(source)[https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html#post-installation-actions]
+## Installation of Post installation actions[source](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html#post-installation-actions)
 ```bash
  export PATH=/usr/local/cuda-11.5/bin${PATH:+:${PATH}}
  systemctl status nvidia-persistenced
@@ -29,7 +29,7 @@ Requires system restart to work
  nvidia-smi
  nvcc -V
 ```
-### Installing nvidia cuda toolkit:(source)[https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html]
+### Installing nvidia cuda toolkit:[source](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html)
 ```bash 
  sudo apt install nvidia-cuda-toolkit
  cat /proc/driver/nvidia/version
