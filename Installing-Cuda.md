@@ -35,3 +35,10 @@ Requires system restart to work
  cat /proc/driver/nvidia/version
  nvcc -V
 ```
+Enable persistance mode:
+```bash
+nvidia-smi -i <target gpu> -pm ENABLED
+```
+
+NOw my CUDA Version: 11.5
+Driver Version: 495.29.05
