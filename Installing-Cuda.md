@@ -1,6 +1,6 @@
 # For installing Cuda for the Ubuntu 18.04 on my laptop running with nvidia GTX 1060 Gmax
 
-## Installing Cuda Drivers via package manager installation(installation source)[https://docs.nvidia.com/datacenter/tesla/tesla-installation-notes/index.html]
+## Installing Cuda Drivers via package manager installation[installation source](https://docs.nvidia.com/datacenter/tesla/tesla-installation-notes/index.html)
 ```bash
  distribution=$(. /etc/os-release;echo $ID$VERSION_ID | sed -e 's/\.//g')
  wget https://developer.download.nvidia.com/compute/cuda/repos/$distribution/x86_64/cuda-$distribution.pin
