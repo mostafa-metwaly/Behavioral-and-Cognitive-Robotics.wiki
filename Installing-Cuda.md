@@ -59,3 +59,9 @@ nvidia-smi -i <target gpu> -pm ENABLED
 
 NOw my CUDA Version: 11.5, 
 Driver Version: 495.29.05
+
+# We have to install the driver inside the docker container as well:
+
+```bash
+apt-get install nvidia-driver-495
+```
