@@ -35,3 +35,5 @@ $ sudo docker run --rm --gpus all nvidia/cuda:11.0-base nvidia-smi
 |=============================================================================|
 +-----------------------------------------------------------------------------+
 ```
+
+adding some post processing commands for docker [installation](https://docs.docker.com/engine/install/linux-postinstall/)
