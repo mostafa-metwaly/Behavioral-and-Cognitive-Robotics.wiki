@@ -1,5 +1,5 @@
 ## Installing Cuda for the Ubuntu 18.04 on my laptop running with nvidia GTX 1060 Gmax
-
+### choose the appropiate CUDA version and install deb(loacl) and it will download the suitable driver with it [ link](https://developer.nvidia.com/cuda-11.2.0-download-archive?target_os=Linux&target_arch=x86_64&target_distro=Ubuntu&target_version=1804&target_type=deblocal)
 ### Installing Cuda Drivers via package manager installation  [installation source](https://docs.nvidia.com/datacenter/tesla/tesla-installation-notes/index.html)
 ```bash
  distribution=$(. /etc/os-release;echo $ID$VERSION_ID | sed -e 's/\.//g')
